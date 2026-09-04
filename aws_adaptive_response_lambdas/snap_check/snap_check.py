@@ -7,7 +7,7 @@ def lambda_handler(event, context):
     
     """
 
-    Function for checking if snapshot/s have completed. Once all snapshot/s are complete, the fucntion will perform the requested action on the 
+    Function for checking if snapshot/s have completed. Once all snapshot/s are complete, the function will perform the requested action on the 
     instance. Also handles action email rejection.
 
     """

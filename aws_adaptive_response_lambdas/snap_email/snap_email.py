@@ -10,9 +10,9 @@ def lambda_handler(event, context):
 
     Function for sending an email to approver to request approval before performing an action on an instance.
 
-    Error handling works differently in this state. If there any errors, the email will not send and the activity will
+    Error handling works differently in this state. If there are any errors, the email will not send and the activity will
     timeout when its preset timeout length is reached (default 24 hrs). This function will directly inform Splunk of 
-    errors in encounters to provide additional context.
+    errors it encounters to provide additional context.
 
     """
 

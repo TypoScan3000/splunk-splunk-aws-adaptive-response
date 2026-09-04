@@ -36,7 +36,7 @@ class ArNotableLogger(object):
         ar_config = lambda_event['config_payload']
 
         # determine if event was run 'ad-hoc' or 'saved search'
-        # from the splnk event and config from the mod-action
+        # from the splunk event and config from the mod-action
         self.ar_event = json.loads(ar_event)
         self.ar_config = json.loads(ar_config)
         if 'orig_sid' in self.ar_event:
@@ -52,7 +52,7 @@ class ArNotableLogger(object):
             self.user = self.ar_config['owner']
 
     def writebase(self, ar_status, action_name=None):
-        """Sends the requried message to Splunk to register
+        """Sends the required message to Splunk to register
         in the ES UI"""
         t = datetime.utcnow()
         s = t.strftime('%Y-%m-%d %H:%M:%S,%f')
@@ -94,7 +94,7 @@ class ArNotableLogger(object):
                                                     app=self.ar_config['app'], splk_user=self.user, status=ar_status)
 
     def _sendbasetest(self, ar_status):
-        """Sends the requried message to Splunk to register
+        """Sends the required message to Splunk to register
         in the ES UI"""
         t = datetime.utcnow()
         s = t.strftime('%Y-%m-%d %H:%M:%S,%f')
